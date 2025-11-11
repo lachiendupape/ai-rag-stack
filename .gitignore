@@ -1,0 +1,6 @@
+@"
+.env
+ollama/models/
+openwebui/
+qdrant_data/
+"@ | Out-File "j:\Git\ai-rag-stack\.gitignore"
